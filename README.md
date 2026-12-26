@@ -218,14 +218,3 @@ See [TESTING.md](TESTING.md) for the manual checklist.
   publicly.
 - The extension never runs or submits your code.
 
-## 9. Working on the UI without spending Gemini quota
-
-Serve the extension folder and open the preview page. It loads the real panel and fills it with mock guidance:
-
-```powershell
-cd extension
-python -m http.server 8770
-# then open http://localhost:8770/tests/preview.html?theme=light
-```
-
-Options: `theme=light|dark`, `state=result|thinking|error`, `w=360` (panel width), `open=1` (expand Concepts learned), `reading=1` (expand the problem and code boxes).
